@@ -2,7 +2,7 @@ import { apiInitializer } from "discourse/lib/api";
 
 const votingCategories = settings.voting_categories.split("|").map(Number);
 
-export default apiInitializer("1.1", (api) => {
+export default apiInitializer((api) => {
   const discovery = api.container.lookup("service:discovery");
 
   function isVotingCategory() {
